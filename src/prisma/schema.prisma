@@ -17,7 +17,7 @@ enum QuestionType {
   TRUTH
   WYR
   PARANOIA
-  HOT_TAKES
+  HOT_TAKE
 }
 
 enum Rating {

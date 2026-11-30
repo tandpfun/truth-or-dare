@@ -18,8 +18,8 @@ const options = [
   },
 ] as const;
 
-const hottakes: Command = {
-  name: 'hot-takes',
+const hottake: Command = {
+  name: 'hot-take',
   description: 'Gives a random hot take to agree or disagree with.',
   category: 'question',
   options,
@@ -29,14 +29,14 @@ const hottakes: Command = {
       ? await ctx.client.database.fetchGuildSettings(ctx.guildId)
       : null;
     const rating = ctx.getOption<Mutable<typeof options[0]>>('rating')?.value;
-    const question = await ctx.client.getQuestion(ctx, 'WYR', rating);
+    const question = await ctx.client.getQuestion(ctx, 'HOT_TAKE', rating);
     if (question.id) ctx.client.metrics.trackRatingSelection(rating || 'NONE');
 
     ctx.reply(
       ctx.client.functions.questionEmbed({
         question,
         rating,
-        componentType: 'HOT_TAKES',
+        componentType: 'HOT_TAKE',
         premium: ctx.premium,
         serverSettings,
         client: ctx.client,
@@ -45,4 +45,4 @@ const hottakes: Command = {
   },
 };
 
-export default hottakes;
+export default hottake;

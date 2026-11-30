@@ -35,6 +35,7 @@ const options = [
           { name: 'WYR', value: 'WYR' },
           { name: 'NHIE', value: 'NHIE' },
           { name: 'PARANOIA', value: 'PARANOIA' },
+          { name: 'HOT TAKES', value: 'HOT_TAKE' },
           { name: 'random', value: 'NONE' },
         ],
       },
