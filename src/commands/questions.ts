@@ -28,6 +28,7 @@ const options = [
           { name: 'wyr', value: 'WYR' },
           { name: 'nhie', value: 'NHIE' },
           { name: 'paranoia', value: 'PARANOIA' },
+          { name: 'hot-take', value: 'HOT_TAKE' },
         ],
       },
       {
@@ -63,6 +64,7 @@ const options = [
           { name: 'wyr', value: 'WYR' },
           { name: 'nhie', value: 'NHIE' },
           { name: 'paranoia', value: 'PARANOIA' },
+          { name: 'hot-take', value: 'HOT_TAKE' },
         ],
         required: true,
       },
@@ -132,6 +134,7 @@ const options = [
           { name: 'wyr', value: 'WYR' },
           { name: 'nhie', value: 'NHIE' },
           { name: 'paranoia', value: 'PARANOIA' },
+          { name: 'hot-take', value: 'HOT_TAKE' },
         ],
       },
       {
