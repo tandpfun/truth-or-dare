@@ -270,7 +270,7 @@ export default class ButtonHandler {
       arr.push({
         type: ComponentType.Button,
         custom_id: makeId('HOT_TAKE'),
-        label: 'Hot Takes',
+        label: 'Hot Take',
         style: ButtonStyle.Primary,
       });
     } else if (type === 'RANDOM') {
